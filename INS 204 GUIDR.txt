@@ -1,0 +1,195 @@
+Based on the provided assignment document, here is a step-by-step guide to efficiently work on the project:
+
+Step 1: Understand the Project's Goal and Scope
+
+
+Project Title: Development of a website for the Department of Cyber Security at the Federal University Dutse.
+
+
+
+Problem Statement: The current website has several issues, including outdated content, a non-intuitive interface, and a lack of mobile optimization. It also lacks integration of key departmental services, which leads to poor user experience, miscommunication, and inefficiency in managing resources and news.
+
+
+
+
+
+Proposed Solution: Develop a modern, responsive, and dynamic website to address these shortcomings.
+
+Step 2: Define Project Requirements and Features
+
+
+Homepage Features: The homepage should include a welcome message, the department's logo, its mission and vision, news and events, notices and circulars, and a photo gallery.
+
+
+Contact Page: A "Contact Us" page with a contact form for name, email, and message submission is required, along with the department's address, phone number, and email.
+
+User Roles and Functionality:
+
+
+Students/Staff/Lecturers: The website should allow them to sign up and log in to register their information.
+
+
+Students: They should be able to view a list of courses (code, name, description, credit hours), update their profile, upload a photo, view the gallery, search, and view the university calendar.
+
+
+Staff: They will have the ability to manage newsletters (upload, delete, update), add/update timetables, and add/update courses for the department.
+
+
+Lecturers: They can upload notes, assignments, and add/view/print attendance records.
+
+Step 3: Plan the Assignment Structure (Based on Assessment Guidelines)
+
+The project report should be structured into several sections with specific deliverables:
+
+
+Section A (2 marks): Create a table of contents, a list of figures, and a list of tables (all automatic). Include an acknowledgment and an abstract.
+
+
+
+Section B (2 marks): Write a one-page introduction. Include the background, problem statement, aim, four objectives, scope of the system, limitations, and a rationale for the project.
+
+
+
+Section C (2 marks): Detail the system request. Conduct a feasibility analysis (technical, economical, and organizational) using tables. Describe the requirement gathering techniques used. Discuss and explain the chosen methodology for the new system (Agile, RAD, or Structured).
+
+
+
+
+
+Section D (1 mark): Present functional and non-functional requirements in a table format. List the hardware, software, and network requirements in tables. Justify the programming languages chosen for the new system.
+
+
+
+
+Section E (6 marks): Design the user interface for the new system. Create a storyboard design with at least five parts. Draw UML diagrams, including a Class Diagram, a Use Case Diagram, at least five Sequence Diagrams with discretion, at least five Activity Diagrams, and a Data Flow Diagram.
+
+
+
+
+Section F (2 marks): Provide a justification and recommendation. Write a conclusion. Include at least 20 references.
+
+
+
+
+Appendix A: Include presentation slides (at least 10) and a record of group meeting attenders.
+
+
+Step 4: Group Collaboration and Logistics
+
+
+Group Members: The assignment is for a group of five people.
+
+
+Documentation: All submissions must be in a spiral binding.
+
+
+Word Count: The maximum word limit for the assignment is 2000 words.
+
+Submission: The deadline for submission is August 30, 2025, and it should be handed to Mal. Ahmad Abdullahi Ibrahim.
+
+
+Meeting Records: Use the provided tables to record group meeting dates, times, locations, attendees, and key points of discussion.
+
+
+
+
+
+
+
+
+waiting
+
+
+To complete the "INS-204: System Analysis and Design" group assignment, follow this step-by-step guide based on the provided document:
+
+Phase 1: Project Planning and Research
+
+Form the Group: This is a group assignment for five people. Record group members' names and registration numbers in the provided table.
+
+
+
+Understand the Problem: The existing website for the Department of Cyber Security has critical issues. These include outdated content, a non-intuitive interface, poor mobile optimization, and a lack of integration for key departmental services like course lists, announcements, staff profiles, and research publications. This leads to poor user experience, miscommunication, and inefficiency.
+
+
+
+
+
+Define the Solution: The goal is to develop a modern, responsive, and dynamic website that addresses these shortcomings. The new website should include a homepage, a contact page, and functionalities for different user types.
+
+
+
+Establish Project Timeline: The submission deadline is August 30, 2025. Use the provided meeting attendance and key note discourse tables to track progress and next steps.
+
+
+
+Phase 2: Documentation and Report Writing
+This phase involves writing the report according to the assessment guidelines.
+
+Section A (2 marks):
+
+Generate a Table of Contents, List of Figures, and List of Tables automatically.
+
+Write an Acknowledgement and an Abstract.
+
+Section B (2 marks):
+
+Write a one-page Introduction.
+
+Cover the Background, Problem Statement, Aim, four Objectives, Scope, Limitations, and Rationale of the project.
+
+Section C (2 marks):
+
+Detail the System Request.
+
+Perform and present a Feasibility Analysis (Technical, Economical, and Organizational) in tables.
+
+Describe the Requirement Gathering Techniques used to understand the current system.
+
+Choose and explain a methodology for the new system, such as Agile, RAD, or Structured Methodologies.
+
+Section D (1 mark):
+
+Present the Functional and Non-functional Requirements in tables.
+
+List the necessary hardware, software, and network requirements in tables.
+
+Justify the programming languages chosen for the new system.
+
+Section E (6 marks):
+
+Design the user interface for the new system.
+
+Create a storyboard design with at least five parts.
+
+Draw the required UML diagrams: Class Diagram, Use Case Diagram, at least five Sequence Diagrams (with use case discretion), and at least five Activity Diagrams.
+
+Create a Data Flow Diagram for the new system.
+
+Section F (2 marks):
+
+Provide a Justification and Recommendation.
+
+Write a Conclusion.
+
+Include at least 20 references.
+
+Phase 3: Finalization and Submission
+
+Appendix: Prepare at least 10 presentation slides for Appendix A.
+
+
+Review: Ensure the assignment is not more than 2000 words.
+
+
+Binding: The final report must be submitted in a spiral binding.
+
+Submission: Hand in the completed assignment to Mal. Ahmad Abdullahi Ibrahim by the deadline.
+
+
+Sources
+
+
+
+
+
+
